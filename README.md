@@ -42,7 +42,6 @@ Here's a map of my work, categorized for clarity:
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=loaymorad&show_icons=true&theme=radical" alt="Loay's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=loaymorad&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
@@ -52,9 +51,7 @@ Here's a map of my work, categorized for clarity:
 
 I'm always open to discussing technology, collaboration on interesting projects, or opportunities in software development and cybersecurity.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](Your-LinkedIn-URL-Here)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](Your-Twitter-URL-Here)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/loaymorad)
 
 <!---
 loaymorad/loaymorad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
